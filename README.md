@@ -2,11 +2,11 @@
 <h1 align="center">Hi 👋, I'm Abdullah Elhadad</h1>
 
 <h2 align="center">
-  AI Engineer | Data Analyst
+  AI Engineer
 </h2>
 
 <h3 align="center">
-  Artificial Intelligence • LLMs • AI Agents • Data Analytics • Business Intelligence
+  Generative AI  • AI Agents • AI Automation • Data Analytics 
 </h3>
 
 <p align="center">
